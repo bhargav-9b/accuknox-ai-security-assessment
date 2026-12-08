@@ -31,3 +31,15 @@ Install dependencies:
 
 ```bash
 pip install requests matplotlib
+### Run Task 1
+python books_api_sqlite.py
+
+### Run Task 2
+First terminal:
+python student_api.py
+
+Second terminal:
+python student_scores_chart.py
+
+### Run Task 3
+python csv_to_sqlite.py
